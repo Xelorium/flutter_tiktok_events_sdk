@@ -11,12 +11,14 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/tiktok/tiktok-business-ios-sdk", from: "1.6.1"),
+        .package(name: "FlutterFramework", path: "../FlutterFramework"),
     ],
     targets: [
         .target(
             name: "tiktok_events_sdk",
             dependencies: [
                 .product(name: "TikTokBusinessSDK", package: "tiktok-business-ios-sdk"),
+                .product(name: "FlutterFramework", package: "FlutterFramework"),
             ],
             path: "Sources/tiktok_events_sdk"
         ),
