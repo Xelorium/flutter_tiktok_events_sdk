@@ -23,7 +23,10 @@ allprojects {
     }
 }
 
-apply(plugin = "com.android.library")
+plugins {
+    id("com.android.library")
+}
+
 apply(plugin = "com.github.ben-manes.versions")
 
 val agpVersion: String = com.android.Version.ANDROID_GRADLE_PLUGIN_VERSION
